@@ -50,19 +50,6 @@ Key Learnings
 * Improving analytical and problem-solving skills.
 * Converting raw data into meaningful business insights.
 
-How to Run the Project Locally
-
-1. Clone this repository:
-    git clone https://github.com/eashwermoutam-coder/Nassau-candy-sales-analysis.git
-2. Open the project folder:
-    cd Nassau-candy-sales-analysis
-3. Install the required libraries:
-    pip install -r requirements.txt
-4. Run the Streamlit application:
-    streamlit run app.py
-5. Open the local URL displayed in your terminal.
-6. Upload your Nassau Candy CSV dataset to explore the dashboard.
-
 Author
 
 R.Rohit Goud
